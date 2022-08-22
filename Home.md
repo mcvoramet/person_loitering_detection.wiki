@@ -2,7 +2,7 @@
 
 # Sequence Diagram
 
-# How to run
+# How to run the project
 
 # Code base explanation
 
